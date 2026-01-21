@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Telling Feedback Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: beige;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            height: 100vh;
+            margin: 0;  
+        }
+        .form-container {
+            align-items: center;
+            background-color: brown;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.319);
+            max-width: 600px;
+            margin:0  auto;
+        }
+        h2 {
+            color: beige;
+            text-align: center;
+        }
+        label {
+            color: beige;
+            font-weight: bold;
+        }
+        textarea {
+            width: 96%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background-color: beige;
+            color: brown;
+        }
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background-color: beige;
+            color: brown;
+        }
+        input[type="submit"] {
+            background-color: beige;
+            color: brown;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        input[type="submit"]:hover {
+            background-color: whitesmoke;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+         <h2>Story Telling Feedback Form</h2>
+        <form action="">
+            <label for="story">Your Story:</label>
+            <br>
+            <textarea name="story" id="" cols="30" rows="10" placeholder="Write here..."></textarea>
+<br><br>
+            <label for="rating">Rate the story:</label>
+            <br>
+            <select name="rating" id="rating">
+                <option value="good">Good</option>
+                <option value="very_good">Very Good</option>
+                <option value="excellent">Excellent</option>
+            </select>
+            <br><br>
+            <input type="submit" value="Submit Feedback">
+
+        </form>
+    </div>
+</body>
+</html>
